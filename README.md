@@ -88,7 +88,7 @@ Multipurpose-Calculator/
 
 **Fatima Rizwan**
 
-- GitHub: [@fatima-rizwan](https://github.com/fatima-rizwan)
+- GitHub: [@ahmed-atttef](https://github.com/ahmedmhariryy)
 
 ---
 
