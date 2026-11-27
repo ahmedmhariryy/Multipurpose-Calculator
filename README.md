@@ -86,9 +86,9 @@ Multipurpose-Calculator/
 
 ## 👩‍💻 Author
 
-**Fatima Rizwan**
+**Ahmed Elhariry**
 
-- GitHub: [@ahmed-atttef](https://github.com/ahmedmhariryy)
+- GitHub: [@ahmedatttef](https://github.com/ahmedmhariryy)
 
 ---
 
